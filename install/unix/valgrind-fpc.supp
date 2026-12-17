@@ -4,3 +4,8 @@
    fun:SYSUTILS_STRSCAN$PCHAR$CHAR$$PCHAR
 }
 
+{
+   fpc-comparebyte-overread
+   Memcheck:Cond
+   fun:SYSTEM_$$_COMPAREBYTE$formal$formal$*
+}
