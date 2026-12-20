@@ -457,7 +457,7 @@ Description: Free Pascal - networking units
  with many popular open source libraries.
  .
  This package contains Free Pascal units for creating network tools: D-Bus,
- httpd-1.3, httpd-2.0, httpd-2.2, ldap, libasync, libcurl, netdb, openssl,
+ httpd-1.3, httpd-2.2, httpd-2.4, ldap, libasync, libcurl, netdb, openssl,
  and pcap.
 
 Package: fp-units-math-3.0.0
